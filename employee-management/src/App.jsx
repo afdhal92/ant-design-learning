@@ -21,10 +21,14 @@ function App() {
       <p>Address</p>
       <input type="text" />
 
+      <p>Phone Number</p>
+      <input type="text" />
+      
       <br />
       <br />
 
       <button>Save</button>
+      <button>Clear</button>
       <button>Cancel</button>
     </div>
   )
